@@ -1,0 +1,17 @@
+{
+    "status": "Ready",
+    "total_samples": 0,
+    "class_distribution": {},
+    "samples_per_emotion": {
+        "happy": 0,
+        "sad": 0,
+        "fear": 0,
+        "surprise": 0,
+        "neutral": 0,
+        "angry": 0
+    },
+    "avg_duration": 0,
+    "training_history": [],
+    "model_path": "emotion_model",
+    "last_run": "Just now"
+}

@@ -1,0 +1,9 @@
+Flask==3.0.0
+Werkzeug==3.0.1
+openai-whisper
+torch
+transformers
+fpdf
+soundfile
+numpy
+scipy

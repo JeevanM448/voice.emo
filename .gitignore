@@ -1,0 +1,24 @@
+# Dataset folders
+Angry/
+Happy/
+Sad/
+Neutral/
+Fearful/
+Surprised/
+Disgusted/
+
+# Dataset zip
+*.zip
+
+# Training artifacts
+training_pipeline/
+
+# Uploads & outputs
+uploads/
+outputs/
+
+# Virtual environment
+.venv/
+
+# System files
+.DS_Store
